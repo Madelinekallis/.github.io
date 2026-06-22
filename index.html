@@ -124,7 +124,7 @@
                         Results-driven software developer with 8 years of experience delivering enterprise-grade solutions. I've been programming since age 18, turning my passion into a career building systems that make businesses run smoother.
                     </p>
                     <p class="text-lg text-gray-300 mb-6 leading-relaxed">
-                        As the sole architect and developer of a comprehensive logistics ERP system, I've gained end-to-end ownership experience spanning system architecture, hardware integration, and production deployment.
+                        As the sole architect and developer of a comprehensive logistics ERP, I've gained end-to-end ownership experience spanning system architecture, hardware integration, third-party API integration, and production deployment. The systems I build run a real haulage operation moving fuel and freight for Northam and Implats mining operations.
                     </p>
                     <p class="text-lg text-gray-300 leading-relaxed">
                         I specialize in bridging legacy systems with modern frameworks, combining deep C# backend expertise with React/Next.js frontend development.
@@ -232,8 +232,8 @@
                         <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">Hardware Interfaces</span>
                         <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">Weighbridges</span>
                         <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">Access Control</span>
-                        <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">External APIs</span>
-                        <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">Border/Port Systems</span>
+                        <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">Fuel-Supplier APIs</span>
+                        <span class="px-3 py-1 bg-secondary rounded-full text-sm text-gray-300">GPS Telematics</span>
                     </div>
                 </div>
 
@@ -287,23 +287,23 @@
                         <div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
                             <span class="text-accent font-semibold">October 2021 – Present</span>
                             <h3 class="text-2xl font-bold mt-2">Software Developer</h3>
-                            <p class="text-gray-400 text-lg">Newton Technologies</p>
+                            <p class="text-gray-400 text-lg">Newton Technologies (part of VR Cargo)</p>
                             <p class="text-gray-500">Mbombela, South Africa</p>
                         </div>
                         <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-accent rounded-full border-4 border-primary"></div>
                         <div class="md:w-1/2 md:pl-12">
                             <div class="bg-secondary rounded-xl p-6 border border-gray-800">
                                 <p class="text-gray-300 mb-4">
-                                    Sole developer of a full-scale logistics ERP system covering the complete business operation. Responsible for entire software lifecycle from architecture through deployment and support.
+                                    Sole developer of the full-scale logistics ERP that runs VR Cargo's haulage operation — moving fuel and freight for Northam (Zondereinde, Booysendal North &amp; South, Eland) and Implats (Marula). Responsible for the entire software lifecycle from architecture through deployment and support.
                                 </p>
                                 <div class="mb-4">
                                     <h4 class="font-semibold text-white mb-2">ERP Modules Built:</h4>
                                     <div class="flex flex-wrap gap-2 text-sm">
                                         <span class="px-2 py-1 bg-primary rounded text-gray-400">Weighbridge Integration</span>
                                         <span class="px-2 py-1 bg-primary rounded text-gray-400">Fleet Management</span>
-                                        <span class="px-2 py-1 bg-primary rounded text-gray-400">Border/Port Integration</span>
+                                        <span class="px-2 py-1 bg-primary rounded text-gray-400">Fuel-Ordering APIs</span>
+                                        <span class="px-2 py-1 bg-primary rounded text-gray-400">GPS Telematics</span>
                                         <span class="px-2 py-1 bg-primary rounded text-gray-400">Driver Management</span>
-                                        <span class="px-2 py-1 bg-primary rounded text-gray-400">TFN Diesel Integration</span>
                                         <span class="px-2 py-1 bg-primary rounded text-gray-400">Route Costing</span>
                                         <span class="px-2 py-1 bg-primary rounded text-gray-400">Payroll System</span>
                                         <span class="px-2 py-1 bg-primary rounded text-gray-400">Access Control</span>
@@ -312,7 +312,7 @@
                                     </div>
                                 </div>
                                 <p class="text-gray-400 text-sm">
-                                    <strong class="text-accent">Key Achievement:</strong> Single-handedly architected, developed, and maintained the entire ERP system, including leading the legacy-to-modern migration from PHP/jQuery to Next.js/React/Tailwind
+                                    <strong class="text-accent">Key Achievement:</strong> Replaced the third-party TFN fuel-ordering platform with two in-house supplier APIs (Simunye Energy + DepotFlow), delivering fuel at roughly R1.08/L below the old rate — a saving on track for R10M+ a year. Also leading the legacy-to-modern migration from PHP/jQuery to Next.js/React/Tailwind.
                                 </p>
                             </div>
                         </div>
@@ -367,74 +367,149 @@
             <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center">
                 Featured <span class="gradient-text">Projects</span>
             </h2>
-            <p class="text-gray-400 text-center mb-16 max-w-2xl mx-auto">
-                Enterprise solutions I've architected and built from the ground up
+            <p class="text-gray-400 text-center mb-12 max-w-2xl mx-auto">
+                Production systems I've architected and built from the ground up. The three Newton systems are live, internal business platforms (login required); LoadPlan is the new rewrite.
             </p>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Logistics ERP System -->
-                <div class="bg-primary rounded-xl border border-gray-800 overflow-hidden card-hover">
-                    <div class="h-48 bg-gradient-to-br from-accent/20 to-purple-500/20 flex items-center justify-center">
-                        <svg class="w-20 h-20 text-accent/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path>
-                        </svg>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">Logistics ERP System</h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- NWP: Logistics ERP -->
+                <div class="bg-primary rounded-xl border border-gray-800 overflow-hidden card-hover flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-accent to-purple-500"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex items-start justify-between gap-3 mb-1">
+                            <h3 class="text-xl font-bold">NWP — Logistics ERP</h3>
+                            <span class="shrink-0 text-xs px-2 py-1 bg-secondary rounded-full text-gray-400 border border-gray-700">Live · login</span>
+                        </div>
+                        <a href="https://nwp.newton.net.za" target="_blank" rel="noopener noreferrer" class="text-accent text-sm hover:underline mb-3 inline-block">nwp.newton.net.za ↗</a>
                         <p class="text-gray-400 mb-4 text-sm">
-                            Full-scale enterprise resource planning system for logistics operations. 10+ integrated modules covering fleet management, payroll, weighbridge integration, and real-time analytics.
+                            The core platform that runs the whole business — multi-site, role-based, and built end to end. Around 24 cron automations keep it running unattended.
                         </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
+                        <h4 class="text-sm font-semibold text-white mb-2">Core functionality</h4>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5 list-disc list-inside marker:text-accent">
+                            <li>Weighbridge hardware integration with automated 30-minute load imports across mine sites</li>
+                            <li>Route Master — route &amp; order planning with cost-per-km (CPK) and revenue-target tracking</li>
+                            <li>Manual load capture, processing, invoicing and load-bonus calculation</li>
+                            <li>Multi-currency revenue reporting with managed FX rates and stakeholder alerts</li>
+                            <li>~24 cron jobs: daily KPI &amp; revenue reports, document/licence expiry, SMS &amp; mail queues</li>
+                            <li>REST APIs for assets, employees and fuel transactions</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">PHP</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">MySQL</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Bootstrap</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">jQuery</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">SendGrid / SMS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Handover: Fuel & Driver Operations -->
+                <div class="bg-primary rounded-xl border border-gray-800 overflow-hidden card-hover flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-green-400 to-cyan-500"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex items-start justify-between gap-3 mb-1">
+                            <h3 class="text-xl font-bold">Handover — Fuel &amp; Driver Ops</h3>
+                            <span class="shrink-0 text-xs px-2 py-1 bg-secondary rounded-full text-gray-400 border border-gray-700">Live · login</span>
+                        </div>
+                        <a href="https://handover.newton.net.za" target="_blank" rel="noopener noreferrer" class="text-green-400 text-sm hover:underline mb-3 inline-block">handover.newton.net.za ↗</a>
+                        <p class="text-gray-400 mb-4 text-sm">
+                            Driver operations plus the in-house fuel-ordering APIs that replaced a third-party platform — the work tracking toward R10M+/year in fuel savings.
+                        </p>
+                        <h4 class="text-sm font-semibold text-white mb-2">Core functionality</h4>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5 list-disc list-inside marker:text-green-400">
+                            <li>Driver clock-in / handover with barcode + SMS-OTP authentication</li>
+                            <li>Fuel-ordering APIs (Simunye Energy + DepotFlow) with email-based order approval and OTP confirmation at the pump</li>
+                            <li>Automated fuel-transaction reconciliation (watermark / incremental sync)</li>
+                            <li>Lynx Telematics GPS integration — live odometer and telemetry streaming</li>
+                            <li>Incident, damage and driver-balance / payroll-deduction tracking</li>
+                            <li>Payroll, performance and shift-profitability reporting (PDF &amp; Excel)</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">PHP</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">MySQL</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">REST APIs</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">cURL</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">FPDF / PhpSpreadsheet</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Control -->
+                <div class="bg-primary rounded-xl border border-gray-800 overflow-hidden card-hover flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-orange-400 to-pink-500"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex items-start justify-between gap-3 mb-1">
+                            <h3 class="text-xl font-bold">Service Control — Workshop &amp; Access</h3>
+                            <span class="shrink-0 text-xs px-2 py-1 bg-secondary rounded-full text-gray-400 border border-gray-700">Live · login</span>
+                        </div>
+                        <a href="https://sc.newton.net.za" target="_blank" rel="noopener noreferrer" class="text-orange-400 text-sm hover:underline mb-3 inline-block">sc.newton.net.za ↗</a>
+                        <p class="text-gray-400 mb-4 text-sm">
+                            Barcode/QR-driven workshop access control and credentials vetting, with a service state machine and real-time SLA dashboards.
+                        </p>
+                        <h4 class="text-sm font-semibold text-white mb-2">Core functionality</h4>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5 list-disc list-inside marker:text-orange-400">
+                            <li>Workshop access control — truck / trailer / bay / mechanic scanning with job-card QR linking</li>
+                            <li>Service-overdue gating that automatically blocks trucks from diesel orders</li>
+                            <li>Credentials scanning (CV, payslip, licence, PDP) via QR with a separate approval role</li>
+                            <li>Real-time SLA dashboards, colour-coded by time and auto-refreshing, for admin / workshop / yard</li>
+                            <li>Employee flagging (notify / block) enforced at the gate</li>
+                            <li>Clocking reports for fleet, staff, drivers and visitors</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">PHP</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">MySQL (dual-DB)</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">QR / Barcode</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">DataTables</span>
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">TCPDF</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LoadPlan: the rewrite -->
+                <div class="bg-primary rounded-xl border border-accent/40 overflow-hidden card-hover flex flex-col">
+                    <div class="h-1.5 bg-gradient-to-r from-accent via-purple-500 to-pink-500"></div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex items-start justify-between gap-3 mb-1">
+                            <h3 class="text-xl font-bold">LoadPlan — Platform Rewrite</h3>
+                            <span class="shrink-0 text-xs px-2 py-1 bg-accent/20 rounded-full text-accent border border-accent/40">New · in dev</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mb-3">
+                            <a href="https://loadplan.co.za" target="_blank" rel="noopener noreferrer" class="text-accent text-sm hover:underline inline-block">loadplan.co.za ↗</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.neurofluxdynamics.loadplanandroid" target="_blank" rel="noopener noreferrer" class="text-accent text-sm hover:underline inline-block">Android app on Google Play ↗</a>
+                        </div>
+                        <p class="text-gray-400 mb-4 text-sm">
+                            The start of moving the ERP off legacy PHP/jQuery onto a modern React/Next.js stack, with a companion Android app. The first piece in production handles the weighbridge operation and core admin.
+                        </p>
+                        <h4 class="text-sm font-semibold text-white mb-2">Core functionality</h4>
+                        <ul class="text-gray-400 text-sm space-y-1.5 mb-5 list-disc list-inside marker:text-accent">
+                            <li>Weighbridge load capture at the bridge</li>
+                            <li>Induct drivers and assets</li>
+                            <li>View completed transactions</li>
+                            <li>Companion Android app on the Google Play Store</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mt-auto">
                             <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Next.js</span>
                             <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">React</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Tailwind</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">SQL Server</span>
-                        </div>
-                        <div class="text-accent text-sm font-medium">Enterprise Solution</div>
-                    </div>
-                </div>
-
-                <!-- Fleet Management System -->
-                <div class="bg-primary rounded-xl border border-gray-800 overflow-hidden card-hover">
-                    <div class="h-48 bg-gradient-to-br from-green-500/20 to-cyan-500/20 flex items-center justify-center">
-                        <svg class="w-20 h-20 text-green-400/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                        </svg>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">Fleet Management System</h3>
-                        <p class="text-gray-400 mb-4 text-sm">
-                            Comprehensive fuel transportation monitoring system. Tracks fuel carrier levels, storage tank volumes, and pump-level dispensing with full supply chain reconciliation.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">ASP.NET</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">C#</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Bootstrap</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">SQL Server</span>
-                        </div>
-                        <div class="text-green-400 text-sm font-medium">Enterprise Solution</div>
-                    </div>
-                </div>
-
-                <!-- Android Truck Stop App -->
-                <div class="bg-primary rounded-xl border border-gray-800 overflow-hidden card-hover">
-                    <div class="h-48 bg-gradient-to-br from-orange-500/20 to-pink-500/20 flex items-center justify-center">
-                        <svg class="w-20 h-20 text-orange-400/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
-                        </svg>
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold mb-2">Truck Stop Mobile App</h3>
-                        <p class="text-gray-400 mb-4 text-sm">
-                            Android application for truck stop operations. Manages access control systems and transporter accounts with real-time synchronization.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Tailwind CSS</span>
                             <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Android</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Java</span>
-                            <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">REST API</span>
                         </div>
-                        <div class="text-orange-400 text-sm font-medium">Mobile Application</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Earlier work -->
+            <h3 class="text-xl font-semibold mt-16 mb-6 text-center text-gray-300">Earlier Work</h3>
+            <div class="max-w-md mx-auto">
+                <div class="bg-primary rounded-xl border border-gray-800 p-6 card-hover">
+                    <h3 class="text-lg font-bold mb-2">Fleet Management System</h3>
+                    <p class="text-gray-400 mb-4 text-sm">
+                        Fuel-transportation monitoring at BBSoftware. Tracked fuel-carrier and storage-tank levels and reconciled pump-level dispensing across the supply chain.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">ASP.NET</span>
+                        <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">C#</span>
+                        <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">Bootstrap</span>
+                        <span class="px-2 py-1 bg-secondary rounded text-xs text-gray-400">SQL Server</span>
                     </div>
                 </div>
             </div>
@@ -512,7 +587,7 @@
     <footer class="py-8 px-6 border-t border-gray-800">
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
             <p class="text-gray-500 text-sm mb-4 md:mb-0">
-                &copy; 2025 Madeline Kallis. All rights reserved.
+                &copy; 2026 Madeline Kallis. All rights reserved.
             </p>
             <p class="text-gray-500 text-sm">
                 MCSD Certified | Senior Software Developer
